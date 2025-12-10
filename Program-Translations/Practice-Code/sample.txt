@@ -1,0 +1,5 @@
+Hello, this is the first line.
+This is the second line.
+C++ file reading example.
+Each line is numbered in the output.
+
